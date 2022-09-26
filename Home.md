@@ -1,4 +1,4 @@
-Swagger-Docs is a node.js library for easily generating swagger api docs with minimal code and setup. This library gives you freedom from generating and maintaining documentation for the APIs endpoints manually and frees you from hassle of update the docs when API changes. It generates and track changes of APIs and reflect them in the UI. This helps you save time, money and productive energy.
+Swagger-Docs is a node.js library for easily generating swagger api docs with minimal code and setup. This library gives you freedom from generating and maintaining documentation for the APIs endpoints manually and frees you from hassle of update the docs when API changes. It generates and track changes of APIs and reflect them in the UI. This helps you save time, money and productive energy on more innovative tasks and challenging problems
 
 ## Resources
 
