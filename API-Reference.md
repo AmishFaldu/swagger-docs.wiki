@@ -7,18 +7,18 @@ This library has rich set of decorators and configuration options, which allows 
 - [Route handler configuration](#route-handler-config)
 - [DTO metadata](#dto-metadata)
 
-### Swagger configuration and setup
+### <a name="config-setup"></a> Swagger configuration and setup
 These APIs allows you to configure and properly setup swagger with your web app.
 1. AppConfig
 2. SwaggerConfig
 3. SwaggerDocs
 
-### Router configuration
+### <a name="router-config"></a> Router configuration
 These APIs allows you to configure router, which can be later bootstrapped with swagger docs as well as web app.
 1. Controller
 2. RouteMiddleware
 
-### Route handler configuration
+### <a name="route-handler-config"></a> Route handler configuration
 These APIs allows you to define routes for your web app. These are further categorised into following sub-categories
 - [Arguments](#route-handler-config-arguments)
 - [Methods](#route-handler-config-methods)
@@ -60,7 +60,7 @@ These APIs allows you to configure and properly setup swagger with your web app.
 9. RouteServers
 
 
-### DTO metadata
+### <a name="dto-metadata"></a> DTO metadata
 These APIs allows you to configure and properly setup swagger with your web app.
 1. IsArray
 2. IsBoolean
