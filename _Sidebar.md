@@ -10,20 +10,20 @@ Swagger-Docs
 - [Discussions](https://github.com/AmishFaldu/swagger-docs/discussions)
 
 ### [API Reference](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference)
-* #### [Configuration and setup](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#Configuration)
+* #### [Configuration and setup](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-swagger-configuration-and-setup)
 
   * AppConfig
   * SwaggerConfig
   * SwaggerDocs
 
-* #### [Router configuration](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#Router-Configuration)
+* #### [Router configuration](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-router-configuration)
 
   * Controller
   * RouteMiddleware
 
-* #### [Route handler](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#Route-Handler)
+* #### [Route handler](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-route-handler-configuration)
 
-  * [Arguments](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#Route-Handler)
+  * [Arguments](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-arguments)
     * PathParam
     * QueryParam
     * Header
@@ -34,7 +34,7 @@ Swagger-Docs
     * File
     * Files
 
-  * [Methods](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#Route-Handler)
+  * [Methods](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-methods)
 
     * Get
     * Put
@@ -45,7 +45,7 @@ Swagger-Docs
     * Patch
     * Trace
 
-  * [Swagger metadata](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#Route-Handler)
+  * [Swagger metadata](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-swagger-metadata)
     
     * RouteResponseBody
     * RouteRequestBody
@@ -57,7 +57,7 @@ Swagger-Docs
     * RouteSecurity
     * RouteServers
 
-* #### [DTO metadata](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#DTO-Metadata)
+* #### [DTO metadata](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-dto-metadata)
 
   * IsArray
   * IsBoolean
