@@ -30,3 +30,6 @@ The internal structure is working based on [Typescript decorators and Reflect Me
 2. Process it, perform validation and converts it in format compatible with Swagger UI config
 3. The processed reflect metadata helps to define routes in web app, so you can call the API.
 4. Then the processed metadata is set into Swagger UI config.
+
+## Where to go next?
+Next up is [Getting Started](https://github.com/AmishFaldu/swagger-docs/wiki/Getting-Started) and get familiar with the library
