@@ -2,6 +2,7 @@
 1. [Installing](#install)
 2. [Typescript compiler configuration](#typescript-config)
 3. ["Hello World!"](#hello-world)
+4. [What's Next?](#whats-next)
 
 ## <a name="install"></a> Installing
 To install this package in your project use below command
@@ -72,3 +73,6 @@ Follow the steps to write your first hello world in swagger-docs
 Now go to `http://localhost:3000/api-explorer`. You can see beautiful swagger API docs for your hello world API.
 
 ![Screenshot 2022-09-27 at 12 44 35 PM](https://user-images.githubusercontent.com/46478801/192458923-d239ad6c-489a-4218-a1b1-93b45bbe713c.png)
+
+### <a name="whats-next"></a> What's Next?
+Next you can start looking for more [complex examples](https://github.com/AmishFaldu/swagger-docs/wiki/Examples) and start integrating library with your project.
