@@ -5,7 +5,7 @@ This library has rich set of decorators and configuration options, which allows 
 - [Swagger configuration and setup](#config-setup)
 - [Router configuration](#router-config)
 - [Route handler configuration](#route-handler-config)
-- [DTO metadata](#dto-metadata)
+- [DTO metadata](#dto-metadata-apis)
 
 ### <a name="config-setup"></a> Swagger configuration and setup
 These APIs allows you to configure and properly setup swagger with your web app.
@@ -60,7 +60,7 @@ These APIs allows you to configure and properly setup swagger with your web app.
 9. RouteServers
 
 
-### <a name="dto-metadata"></a> DTO metadata
+### <a name="dto-metadata-apis"></a> DTO metadata
 These APIs allows you to configure and properly setup swagger with your web app.
 1. IsArray
 2. IsBoolean
