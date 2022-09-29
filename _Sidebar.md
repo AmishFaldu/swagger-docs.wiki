@@ -12,7 +12,6 @@ Swagger-Docs
 ### [API Reference](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference)
 * #### [Configuration and setup](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-swagger-configuration-and-setup)
 
-  * AppConfig
   * SwaggerConfig
   * SwaggerDocs
 
