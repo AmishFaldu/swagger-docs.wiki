@@ -53,17 +53,13 @@ Follow the steps to write your first hello world in swagger-docs
     .setDescription("Hello world swagger description")
     .finalizeConfig();
     ```
-4. Bootstrap your controllers to express app
+4. Bootstrap controllers and prepare your app to serve swagger UI
     ```
-    const appConfig = new AppConfig(swaggerConfig);
-    appConfig.bootstrapControllersToApp(app, [HelloWorld]);
-    ```
-5. Prepare your app to serve swagger UI
-    ```
-    const swaggerDocs = new SwaggerDocs(appConfig.getSwaggerDocument());
+    const swaggerDocs = new SwaggerDocs(swaggerConfig);
+    swaggerDocs.bootstrapControllersToApp([HelloWorld]);
     swaggerDocs.setup(app, "api-explorer");
     ```
-6. Start express server
+5. Start express server
    ```
    app.listen(3000, () => {
      console.log("Listening");
