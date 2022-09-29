@@ -31,7 +31,6 @@ Swagger-Docs
     * Response
     * Next
     * File
-    * Files
 
   * [Methods](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference#-methods)
 
