@@ -145,5 +145,5 @@ This is where we explore a great variety of complex examples, which can be used 
 
 
 ## <a name="whats-next"></a> What's Next?
-These complex examples are just to show off how to create great API docs, but as with everything sky is the limit. You can now start with [API Reference](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference) and build powerful swagger UI.
+These complex examples are just to show how to create great API docs, but sky is the limit here. You can now start with [API Reference](https://github.com/AmishFaldu/swagger-docs/wiki/API-Reference) and build powerful swagger UI.
 
