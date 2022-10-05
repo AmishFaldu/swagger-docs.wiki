@@ -7,7 +7,7 @@
 ## <a name="install"></a> Installing
 To install this package in your project use below command
 ```
-npm i swagger-docs --save-exact
+npm i @amishfaldu/swagger-docs --save-exact
 ```
 The optional `--save-exact` will pin this dependency to a specific latest version.
 
